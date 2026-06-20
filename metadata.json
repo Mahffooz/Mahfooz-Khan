@@ -1,0 +1,6 @@
+{
+  "name": "Real Estate Agency",
+  "description": "A professional real estate agency website featuring a dark, professional design with property listings and inquiry management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
